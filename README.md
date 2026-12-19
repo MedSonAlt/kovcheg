@@ -1,6 +1,6 @@
 # КОВЧЕГ для Windows x64
 
-[Скачать игру в ZIP](https://github.com/MedSonAlt/kovcheg/archive/refs/heads/codex/windows-x64.zip)
+[Скачать игру в ZIP](https://github.com/MedSonAlt/kovcheg/archive/refs/heads/windows-x64.zip)
 
 Распакуйте архив целиком и запустите **Kovcheg.exe**. Оставьте рядом с ним папку Kovcheg_Data, библиотеки и остальные файлы сборки.
 
